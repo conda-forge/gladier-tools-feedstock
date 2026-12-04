@@ -1,13 +1,13 @@
 {% set name = "gladier-tools" %}
-{% set version = "0.5.4" %}
+{% set version = "0.6.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  - url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-    sha256: da177f5e33bbdb9db65251eb0c49b8ea24cfb813865622364ab7a3148320c043
+  - url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
+    sha256: a52cb0ba05b0b95107ee894e9e76dfb818e2c1e6dcc450fa6e1c7ef169368fa8
 
 build:
   noarch: python
